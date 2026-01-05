@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345287941948",
+    "project_id": "sevasetu-1c88e",
+    "storage_bucket": "sevasetu-1c88e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345287941948:android:38a99b44327bed3cfc0839",
+        "android_client_info": {
+          "package_name": "com.ImpactConnect.sevaSetu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBcvqFbDIXUVBV2n3L8vTUSUyddM5stNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

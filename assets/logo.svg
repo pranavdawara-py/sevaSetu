@@ -1,0 +1,81 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <!-- Metallic Gold Gradient with multi-stops for shine -->
+        <linearGradient id="goldShine" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#8A6E2F" />
+            <stop offset="25%" style="stop-color:#F5E29F" />
+            <stop offset="50%" style="stop-color:#B8860B" />
+            <stop offset="75%" style="stop-color:#F5E29F" />
+            <stop offset="100%" style="stop-color:#8A6E2F" />
+        </linearGradient>
+
+        <!-- Deep Gradient for the Badge Background (Floating Circle) -->
+        <radialGradient id="badgeBG" cx="50%" cy="50%" r="50%" fx="50%" fy="35%">
+            <stop offset="0%" style="stop-color:#1e4d92" />
+            <stop offset="70%" style="stop-color:#0a1a33" />
+            <stop offset="100%" style="stop-color:#02050a" />
+        </radialGradient>
+
+        <!-- River Glow Gradient -->
+        <linearGradient id="riverFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#00d2ff;stop-opacity:0" />
+            <stop offset="50%" style="stop-color:#3a7bd5;stop-opacity:0.6" />
+            <stop offset="100%" style="stop-color:#00d2ff;stop-opacity:0" />
+        </linearGradient>
+    </defs>
+
+    <!-- 1. Circular Badge (Stays transparent outside) -->
+    <circle cx="256" cy="256" r="240" fill="url(#badgeBG)" />
+    <circle cx="256" cy="256" r="240" stroke="url(#goldShine)" stroke-width="8" />
+    <circle cx="256" cy="256" r="232" stroke="url(#goldShine)" stroke-width="1" opacity="0.4" />
+
+    <!-- 2. The Bridge (Setu) Architectural Detail -->
+    <!-- Heavy Support Pillars -->
+    <rect x="135" y="150" width="16" height="170" fill="url(#goldShine)" rx="3" />
+    <rect x="361" y="150" width="16" height="170" fill="url(#goldShine)" rx="3" />
+
+    <!-- Pillar Toppers -->
+    <circle cx="143" cy="150" r="10" fill="url(#goldShine)" />
+    <circle cx="369" cy="150" r="10" fill="url(#goldShine)" />
+
+    <!-- Main Suspension Cables -->
+    <path d="M143 150 Q 256 380, 369 150" stroke="url(#goldShine)" stroke-width="10" fill="none" stroke-linecap="round" />
+    <path d="M143 165 Q 256 360, 369 165" stroke="url(#goldShine)" stroke-width="2" fill="none" opacity="0.5" />
+
+    <!-- Vertical Support Struts -->
+    <line x1="180" y1="230" x2="180" y2="320" stroke="url(#goldShine)" stroke-width="1.5" opacity="0.6" />
+    <line x1="220" y1="275" x2="220" y2="320" stroke="url(#goldShine)" stroke-width="1.5" opacity="0.6" />
+    <line x1="292" y1="275" x2="292" y2="320" stroke="url(#goldShine)" stroke-width="1.5" opacity="0.6" />
+    <line x1="332" y1="230" x2="332" y2="320" stroke="url(#goldShine)" stroke-width="1.5" opacity="0.6" />
+
+    <!-- Bridge Foundation Deck -->
+    <path d="M100 320 L 412 320" stroke="url(#goldShine)" stroke-width="12" stroke-linecap="round" />
+
+    <!-- 3. The Seva (Helping Hands) -->
+    <!-- Positioned above the bridge deck, integrated into the design -->
+    <g opacity="0.95">
+        <path d="M210 240 C 210 240, 230 205, 256 205 C 282 205, 302 240, 302 240" stroke="white" stroke-width="10" stroke-linecap="round" fill="none" />
+        <path d="M225 258 L 287 258" stroke="white" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+    </g>
+
+    <!-- 4. River Ripples at Bottom -->
+    <path d="M150 365 Q 256 345, 362 365" stroke="url(#riverFlow)" stroke-width="6" fill="none" />
+
+    <!-- 5. App Name (Arched) -->
+    <defs>
+        <path id="nameCurve" d="M 120,150 A 160,160 0 0,1 392,150" />
+    </defs>
+    <text fill="url(#goldShine)" font-family="Verdana, sans-serif" font-weight="bold" font-size="52" letter-spacing="4">
+        <textPath xlink:href="#nameCurve" startOffset="50%" text-anchor="middle">SEVASETU</textPath>
+    </text>
+
+    <!-- 6. Stylized Green Lotus Symbol -->
+    <g transform="translate(231, 385) scale(0.5)">
+        <path d="M50 0 C 80 30, 50 90, 50 90 C 50 90, 20 30, 50 0Z" fill="#4CAF50" />
+        <path d="M10 50 Q 0 80, 50 90" stroke="#81C784" stroke-width="4" fill="none" />
+        <path d="M90 50 Q 100 80, 50 90" stroke="#81C784" stroke-width="4" fill="none" />
+    </g>
+
+    <!-- 7. Tagline -->
+    <text x="50%" y="475" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold" letter-spacing="3" opacity="0.8">BRIDGING SERVICE • BUILDING COMMUNITY</text>
+</svg>
